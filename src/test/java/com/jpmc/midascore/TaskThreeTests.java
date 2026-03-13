@@ -40,7 +40,7 @@ public class TaskThreeTests {
         logger.info("kill this test once you find the answer");
         while (true) {
             Thread.sleep(20000);
-            logger.info("...");
+            logger.info("waldorf balance check - check DB now");
         }
     }
 }
